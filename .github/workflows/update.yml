@@ -1,0 +1,33 @@
+name: Update F1 Chinese calendar
+
+on:
+  schedule:
+    - cron: "20 1 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate Chinese ICS files
+        run: python3 generate.py
+      - name: Commit updated calendars
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add calendar.ics cal_race.ics cal_weekend.ics cal_practice.ics schedule.json updated.txt
+          if git diff --cached --quiet; then
+            echo "No calendar changes."
+          else
+            git commit -m "Update Chinese F1 calendar from official feed"
+            git push
+          fi
