@@ -171,7 +171,7 @@
 
     <section class="card">
       <h2>完整版</h2>
-      <p>包含季前测试、练习赛、排位赛、冲刺赛和正赛，适合一次订全。</p>
+      <p>包含季前测试、练习赛、排位赛、冲刺赛和正赛，适合一次订全。下面是可直接订阅的公开链接。</p>
       <div class="url-row">
         <div class="url" id="url-full"></div>
         <button type="button" data-copy="url-full">复制</button>
@@ -238,6 +238,7 @@
   </div>
 
   <script>
+    const PUBLIC_BASE = "https://conflux-336.github.io/F1Calendar/";
     const files = {
       "url-full": "calendar.ics",
       "url-weekend": "cal_weekend.ics",
@@ -245,12 +246,12 @@
       "url-practice": "cal_practice.ics",
     };
 
-    function absUrl(file) {
-      return new URL(file, window.location.href).href;
+    function publicUrl(file) {
+      return new URL(file, PUBLIC_BASE).href;
     }
 
     Object.entries(files).forEach(([id, file]) => {
-      document.getElementById(id).textContent = absUrl(file);
+      document.getElementById(id).textContent = publicUrl(file);
     });
 
     document.querySelectorAll("button[data-copy]").forEach((button) => {
