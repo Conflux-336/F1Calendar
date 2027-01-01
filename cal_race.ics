@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:F1 中文赛历 · 正赛
 X-WR-TIMEZONE:Asia/Shanghai
 X-WR-CALDESC:根据 F1 官方赛历生成的中文订阅，当前覆盖 202
- 7 赛季。更新时间：2026-12-31 15:57。仅包含各站正赛。
+ 7 赛季。更新时间：2027-01-01 16:22。仅包含各站正赛。
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -21,7 +21,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:f1zh-6aad348554aa884dbf24c1d8@f1calendar
-DTSTAMP:20261231T075751Z
+DTSTAMP:20270101T082242Z
 CREATED:20261226T114434Z
 LAST-MODIFIED:20261226T114434Z
 DTSTART:20270314T150000Z
@@ -32,8 +32,8 @@ DESCRIPTION:分站：第1站 · 巴林大奖赛\n周末类型：冲刺周
  正赛\n时间：2027年3月14日 23:00–2027年3月15日 01:00（北京
  时间）\n当地：2027年3月14日 18:00–20:00（萨基尔当地时间
  ）\n\n数据来源：F1 官方赛历\nhttps://calendar.formula1.com/\nhtt
- ps://www.formula1.com/en/racing/2027/bahrain\n更新时间：2026-12-31 15
- :57
+ ps://www.formula1.com/en/racing/2027/bahrain\n更新时间：2027-01-01 16
+ :22
 LOCATION:巴林国际赛道
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -47,7 +47,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1zh-6ab1370b54aa884dc437818c@f1calendar
-DTSTAMP:20261231T075751Z
+DTSTAMP:20270101T082242Z
 CREATED:20261226T114434Z
 LAST-MODIFIED:20261226T114434Z
 DTSTART:20270321T180000Z
@@ -58,8 +58,8 @@ DESCRIPTION:分站：第2站 · 沙特阿拉伯大奖赛\n周末类型：
  道\n赛程：正赛\n时间：2027年3月22日 02:00–04:00（北京时
  间）\n当地：2027年3月21日 21:00–23:00（吉达当地时间）\n\
  n数据来源：F1 官方赛历\nhttps://calendar.formula1.com/\nhttps://w
- ww.formula1.com/en/racing/2027/saudi-arabia\n更新时间：2026-12-31 15:
- 57
+ ww.formula1.com/en/racing/2027/saudi-arabia\n更新时间：2027-01-01 16:
+ 22
 LOCATION:吉达滨海赛道
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -73,7 +73,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1zh-6ab1370b54aa884dc4378191@f1calendar
-DTSTAMP:20261231T075751Z
+DTSTAMP:20270101T082242Z
 CREATED:20261226T114434Z
 LAST-MODIFIED:20261226T114434Z
 DTSTART:20270404T050000Z
@@ -84,8 +84,8 @@ DESCRIPTION:分站：第3站 · 澳大利亚大奖赛\n周末类型：冲
  赛道\n赛程：正赛\n时间：2027年4月4日 13:00–15:00（北京
  时间）\n当地：2027年4月4日 15:00–17:00（墨尔本当地时间
  ）\n\n数据来源：F1 官方赛历\nhttps://calendar.formula1.com/\nhtt
- ps://www.formula1.com/en/racing/2027/australia\n更新时间：2026-12-31 
- 15:57
+ ps://www.formula1.com/en/racing/2027/australia\n更新时间：2027-01-01 
+ 16:22
 LOCATION:阿尔伯特公园赛道
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -99,7 +99,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1zh-6ab1370b54aa884dc4378196@f1calendar
-DTSTAMP:20261231T075751Z
+DTSTAMP:20270101T082242Z
 CREATED:20261226T114434Z
 LAST-MODIFIED:20261226T114434Z
 DTSTART:20270411T060000Z
@@ -110,7 +110,7 @@ DESCRIPTION:分站：第4站 · 日本大奖赛\n周末类型：冲刺周
  时间：2027年4月11日 14:00–16:00（北京时间）\n当地：2027
  年4月11日 15:00–17:00（铃鹿当地时间）\n\n数据来源：F1 
  官方赛历\nhttps://calendar.formula1.com/\nhttps://www.formula1.com/en/
- racing/2027/japan\n更新时间：2026-12-31 15:57
+ racing/2027/japan\n更新时间：2027-01-01 16:22
 LOCATION:铃鹿赛道
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -124,7 +124,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1zh-6aad348554aa884dc43767e8@f1calendar
-DTSTAMP:20261231T075751Z
+DTSTAMP:20270101T082242Z
 CREATED:20261226T114434Z
 LAST-MODIFIED:20261226T114434Z
 DTSTART:20270418T070000Z
@@ -135,7 +135,7 @@ DESCRIPTION:分站：第5站 · 中国大奖赛\n周末类型：常规周
  正赛\n时间：2027年4月18日 15:00–17:00（北京时间）\n当地
  ：2027年4月18日 15:00–17:00（上海当地时间）\n\n数据来源
  ：F1 官方赛历\nhttps://calendar.formula1.com/\nhttps://www.formula1.c
- om/en/racing/2027/china\n更新时间：2026-12-31 15:57
+ om/en/racing/2027/china\n更新时间：2027-01-01 16:22
 LOCATION:上海国际赛车场
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -149,7 +149,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1zh-6aad348554aa884dc43767ed@f1calendar
-DTSTAMP:20261231T075751Z
+DTSTAMP:20270101T082242Z
 CREATED:20261226T114434Z
 LAST-MODIFIED:20261226T114434Z
 DTSTART:20270502T200000Z
@@ -160,7 +160,7 @@ DESCRIPTION:分站：第6站 · 迈阿密大奖赛\n周末类型：常规
  程：正赛\n时间：2027年5月3日 04:00–06:00（北京时间）\n
  当地：2027年5月2日 16:00–18:00（迈阿密当地时间）\n\n数
  据来源：F1 官方赛历\nhttps://calendar.formula1.com/\nhttps://www.f
- ormula1.com/en/racing/2027/miami\n更新时间：2026-12-31 15:57
+ ormula1.com/en/racing/2027/miami\n更新时间：2027-01-01 16:22
 LOCATION:迈阿密国际赛道
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -174,7 +174,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1zh-6ab1370b54aa884dc437819b@f1calendar
-DTSTAMP:20261231T075751Z
+DTSTAMP:20270101T082242Z
 CREATED:20261226T114434Z
 LAST-MODIFIED:20261226T114434Z
 DTSTART:20270523T190000Z
@@ -185,8 +185,8 @@ DESCRIPTION:分站：第7站 · 加拿大大奖赛\n周末类型：冲刺
  赛道\n赛程：正赛\n时间：2027年5月24日 03:00–05:00（北京
  时间）\n当地：2027年5月23日 15:00–17:00（蒙特利尔当地时
  间）\n\n数据来源：F1 官方赛历\nhttps://calendar.formula1.com/\n
- https://www.formula1.com/en/racing/2027/canada\n更新时间：2026-12-31 
- 15:57
+ https://www.formula1.com/en/racing/2027/canada\n更新时间：2027-01-01 
+ 16:22
 LOCATION:吉尔·维伦纽夫赛道
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -200,7 +200,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1zh-6ab1370b54aa884dc43781a0@f1calendar
-DTSTAMP:20261231T075751Z
+DTSTAMP:20270101T082242Z
 CREATED:20261226T114434Z
 LAST-MODIFIED:20261226T114434Z
 DTSTART:20270606T130000Z
@@ -211,7 +211,7 @@ DESCRIPTION:分站：第8站 · 摩纳哥大奖赛\n周末类型：冲刺
  程：正赛\n时间：2027年6月6日 21:00–23:00（北京时间）\n
  当地：2027年6月6日 15:00–17:00（蒙特卡洛当地时间）\n\n
  数据来源：F1 官方赛历\nhttps://calendar.formula1.com/\nhttps://ww
- w.formula1.com/en/racing/2027/monaco\n更新时间：2026-12-31 15:57
+ w.formula1.com/en/racing/2027/monaco\n更新时间：2027-01-01 16:22
 LOCATION:摩纳哥赛道
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -225,7 +225,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1zh-6ab1370b54aa884dc43781a5@f1calendar
-DTSTAMP:20261231T075751Z
+DTSTAMP:20270101T082242Z
 CREATED:20261226T114434Z
 LAST-MODIFIED:20261226T114434Z
 DTSTART:20270620T140000Z
@@ -237,7 +237,7 @@ DESCRIPTION:分站：第9站 · 葡萄牙大奖赛\n周末类型：常规
  0:00（北京时间）\n当地：2027年6月20日 15:00–17:00（波尔
  蒂芒当地时间）\n\n数据来源：F1 官方赛历\nhttps://calendar.
  formula1.com/\nhttps://www.formula1.com/en/racing/2027/portugal\n更新时
- 间：2026-12-31 15:57
+ 间：2027-01-01 16:22
 LOCATION:阿尔加维国际赛道
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -251,7 +251,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1zh-6aad348554aa884dc43767f1@f1calendar
-DTSTAMP:20261231T075751Z
+DTSTAMP:20270101T082242Z
 CREATED:20261226T114434Z
 LAST-MODIFIED:20261226T114434Z
 DTSTART:20270704T140000Z
@@ -262,7 +262,7 @@ DESCRIPTION:分站：第10站 · 英国大奖赛\n周末类型：冲刺周
  时间：2027年7月4日 22:00–2027年7月5日 00:00（北京时间）\n
  当地：2027年7月4日 15:00–17:00（银石当地时间）\n\n数据
  来源：F1 官方赛历\nhttps://calendar.formula1.com/\nhttps://www.form
- ula1.com/en/racing/2027/great-britain\n更新时间：2026-12-31 15:57
+ ula1.com/en/racing/2027/great-britain\n更新时间：2027-01-01 16:22
 LOCATION:银石赛道
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -276,7 +276,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1zh-6aad348554aa884dbf24c1dd@f1calendar
-DTSTAMP:20261231T075751Z
+DTSTAMP:20270101T082242Z
 CREATED:20261226T114434Z
 LAST-MODIFIED:20261226T114434Z
 DTSTART:20270711T130000Z
@@ -287,7 +287,7 @@ DESCRIPTION:分站：第11站 · 奥地利大奖赛\n周末类型：常规
  赛程：正赛\n时间：2027年7月11日 21:00–23:00（北京时间）
  \n当地：2027年7月11日 15:00–17:00（施皮尔贝格当地时间）
  \n\n数据来源：F1 官方赛历\nhttps://calendar.formula1.com/\nhttps:
- //www.formula1.com/en/racing/2027/austria\n更新时间：2026-12-31 15:57
+ //www.formula1.com/en/racing/2027/austria\n更新时间：2027-01-01 16:22
 LOCATION:红牛环赛道
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -301,7 +301,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1zh-6ab1370b54aa884dc43781aa@f1calendar
-DTSTAMP:20261231T075751Z
+DTSTAMP:20270101T082242Z
 CREATED:20261226T114434Z
 LAST-MODIFIED:20261226T114434Z
 DTSTART:20270725T130000Z
@@ -312,7 +312,7 @@ DESCRIPTION:分站：第12站 · 比利时大奖赛\n周末类型：常规
  道\n赛程：正赛\n时间：2027年7月25日 21:00–23:00（北京时
  间）\n当地：2027年7月25日 15:00–17:00（斯帕当地时间）\n\
  n数据来源：F1 官方赛历\nhttps://calendar.formula1.com/\nhttps://w
- ww.formula1.com/en/racing/2027/belgium\n更新时间：2026-12-31 15:57
+ ww.formula1.com/en/racing/2027/belgium\n更新时间：2027-01-01 16:22
 LOCATION:斯帕-弗朗科尔尚赛道
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -326,7 +326,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1zh-6ab1370b54aa884dc43781af@f1calendar
-DTSTAMP:20261231T075751Z
+DTSTAMP:20270101T082242Z
 CREATED:20261226T114434Z
 LAST-MODIFIED:20261226T114434Z
 DTSTART:20270801T130000Z
@@ -337,7 +337,7 @@ DESCRIPTION:分站：第13站 · 匈牙利大奖赛\n周末类型：常规
  赛程：正赛\n时间：2027年8月1日 21:00–23:00（北京时间）\
  n当地：2027年8月1日 15:00–17:00（布达佩斯当地时间）\n\n
  数据来源：F1 官方赛历\nhttps://calendar.formula1.com/\nhttps://ww
- w.formula1.com/en/racing/2027/hungary\n更新时间：2026-12-31 15:57
+ w.formula1.com/en/racing/2027/hungary\n更新时间：2027-01-01 16:22
 LOCATION:亨格罗宁赛道
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -351,7 +351,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1zh-6ab1370b54aa884dc43781b4@f1calendar
-DTSTAMP:20261231T075751Z
+DTSTAMP:20270101T082242Z
 CREATED:20261226T114434Z
 LAST-MODIFIED:20261226T114434Z
 DTSTART:20270905T130000Z
@@ -362,7 +362,7 @@ DESCRIPTION:分站：第14站 · 意大利大奖赛\n周末类型：冲刺
  程：正赛\n时间：2027年9月5日 21:00–23:00（北京时间）\n
  当地：2027年9月5日 15:00–17:00（蒙扎当地时间）\n\n数据
  来源：F1 官方赛历\nhttps://calendar.formula1.com/\nhttps://www.form
- ula1.com/en/racing/2027/italy\n更新时间：2026-12-31 15:57
+ ula1.com/en/racing/2027/italy\n更新时间：2027-01-01 16:22
 LOCATION:蒙扎国家赛车场
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -376,7 +376,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1zh-6aad348654aa884dbf24c1de@f1calendar
-DTSTAMP:20261231T075751Z
+DTSTAMP:20270101T082242Z
 CREATED:20261226T114434Z
 LAST-MODIFIED:20261226T114434Z
 DTSTART:20270912T130000Z
@@ -387,7 +387,7 @@ DESCRIPTION:分站：第15站 · 西班牙大奖赛\n周末类型：常规
  \n赛程：正赛\n时间：2027年9月12日 21:00–23:00（北京时间
  ）\n当地：2027年9月12日 15:00–17:00（马德里当地时间）\n\
  n数据来源：F1 官方赛历\nhttps://calendar.formula1.com/\nhttps://w
- ww.formula1.com/en/racing/2027/spain\n更新时间：2026-12-31 15:57
+ ww.formula1.com/en/racing/2027/spain\n更新时间：2027-01-01 16:22
 LOCATION:马德里 Madring 赛道
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -401,7 +401,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1zh-6aad348654aa884dbf24c1e3@f1calendar
-DTSTAMP:20261231T075751Z
+DTSTAMP:20270101T082242Z
 CREATED:20261226T114434Z
 LAST-MODIFIED:20261226T114434Z
 DTSTART:20270926T110000Z
@@ -412,7 +412,7 @@ DESCRIPTION:分站：第16站 · 阿塞拜疆大奖赛\n周末类型：常
  赛程：正赛\n时间：2027年9月26日 19:00–21:00（北京时间）
  \n当地：2027年9月26日 15:00–17:00（巴库当地时间）\n\n数
  据来源：F1 官方赛历\nhttps://calendar.formula1.com/\nhttps://www.f
- ormula1.com/en/racing/2027/azerbaijan\n更新时间：2026-12-31 15:57
+ ormula1.com/en/racing/2027/azerbaijan\n更新时间：2027-01-01 16:22
 LOCATION:巴库市街赛道
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -426,7 +426,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1zh-6ab1370b54aa884dc43781b9@f1calendar
-DTSTAMP:20261231T075751Z
+DTSTAMP:20270101T082242Z
 CREATED:20261226T114434Z
 LAST-MODIFIED:20261226T114434Z
 DTSTART:20271003T120000Z
@@ -437,8 +437,8 @@ DESCRIPTION:分站：第17站 · 土耳其大奖赛\n周末类型：常规
  园赛道\n赛程：正赛\n时间：2027年10月3日 20:00–22:00（北
  京时间）\n当地：2027年10月3日 15:00–17:00（伊斯坦布尔当
  地时间）\n\n数据来源：F1 官方赛历\nhttps://calendar.formula1.
- com/\nhttps://www.formula1.com/en/racing/2027/turkey\n更新时间：2026-
- 12-31 15:57
+ com/\nhttps://www.formula1.com/en/racing/2027/turkey\n更新时间：2027-
+ 01-01 16:22
 LOCATION:伊斯坦布尔公园赛道
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -452,7 +452,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1zh-6ab1370b54aa884dc43781be@f1calendar
-DTSTAMP:20261231T075751Z
+DTSTAMP:20270101T082242Z
 CREATED:20261226T114434Z
 LAST-MODIFIED:20261226T114434Z
 DTSTART:20271010T120000Z
@@ -463,7 +463,7 @@ DESCRIPTION:分站：第18站 · 新加坡大奖赛\n周末类型：常规
  赛程：正赛\n时间：2027年10月10日 20:00–22:00（北京时间
  ）\n当地：2027年10月10日 20:00–22:00（滨海湾当地时间）\n
  \n数据来源：F1 官方赛历\nhttps://calendar.formula1.com/\nhttps://
- www.formula1.com/en/racing/2027/singapore\n更新时间：2026-12-31 15:57
+ www.formula1.com/en/racing/2027/singapore\n更新时间：2027-01-01 16:22
 LOCATION:滨海湾市街赛道
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -477,7 +477,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1zh-6ab1370b54aa884dc43781c3@f1calendar
-DTSTAMP:20261231T075751Z
+DTSTAMP:20270101T082242Z
 CREATED:20261226T114434Z
 LAST-MODIFIED:20261226T114434Z
 DTSTART:20271024T200000Z
@@ -488,7 +488,7 @@ DESCRIPTION:分站：第19站 · 美国大奖赛\n周末类型：常规周
  n时间：2027年10月25日 04:00–06:00（北京时间）\n当地：2027
  年10月24日 15:00–17:00（奥斯汀当地时间）\n\n数据来源：F
  1 官方赛历\nhttps://calendar.formula1.com/\nhttps://www.formula1.com/e
- n/racing/2027/united-states\n更新时间：2026-12-31 15:57
+ n/racing/2027/united-states\n更新时间：2027-01-01 16:22
 LOCATION:美洲赛道
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -502,7 +502,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1zh-6aad348654aa884dbf24c1e4@f1calendar
-DTSTAMP:20261231T075751Z
+DTSTAMP:20270101T082242Z
 CREATED:20261226T114434Z
 LAST-MODIFIED:20261226T114434Z
 DTSTART:20271031T200000Z
@@ -513,8 +513,8 @@ DESCRIPTION:分站：第20站 · 墨西哥大奖赛\n周末类型：常规
  赛道\n赛程：正赛\n时间：2027年11月1日 04:00–06:00（北京
  时间）\n当地：2027年10月31日 14:00–16:00（墨西哥城当地
  时间）\n\n数据来源：F1 官方赛历\nhttps://calendar.formula1.com
- /\nhttps://www.formula1.com/en/racing/2027/mexico\n更新时间：2026-12-
- 31 15:57
+ /\nhttps://www.formula1.com/en/racing/2027/mexico\n更新时间：2027-01-
+ 01 16:22
 LOCATION:罗德里格斯兄弟赛道
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -528,7 +528,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1zh-6aad430054aa884a2d374cff@f1calendar
-DTSTAMP:20261231T075751Z
+DTSTAMP:20270101T082242Z
 CREATED:20261226T114434Z
 LAST-MODIFIED:20261226T114434Z
 DTSTART:20271107T170000Z
@@ -539,8 +539,8 @@ DESCRIPTION:分站：第21站 · 圣保罗大奖赛\n周末类型：冲刺
  赛道\n赛程：正赛\n时间：2027年11月8日 01:00–03:00（北京
  时间）\n当地：2027年11月7日 14:00–16:00（圣保罗当地时间
  ）\n\n数据来源：F1 官方赛历\nhttps://calendar.formula1.com/\nhtt
- ps://www.formula1.com/en/racing/2027/brazil\n更新时间：2026-12-31 15:
- 57
+ ps://www.formula1.com/en/racing/2027/brazil\n更新时间：2027-01-01 16:
+ 22
 LOCATION:若泽·卡洛斯·帕塞赛道
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -554,7 +554,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1zh-6ab1370b54aa884dc43781c8@f1calendar
-DTSTAMP:20261231T075751Z
+DTSTAMP:20270101T082242Z
 CREATED:20261226T114434Z
 LAST-MODIFIED:20261226T114434Z
 DTSTART:20271121T040000Z
@@ -566,7 +566,7 @@ DESCRIPTION:分站：第22站 · 拉斯维加斯大奖赛\n周末类型：
  北京时间）\n当地：2027年11月20日 20:00–22:00（拉斯维加
  斯当地时间）\n\n数据来源：F1 官方赛历\nhttps://calendar.for
  mula1.com/\nhttps://www.formula1.com/en/racing/2027/las-vegas\n更新时
- 间：2026-12-31 15:57
+ 间：2027-01-01 16:22
 LOCATION:拉斯维加斯大道赛道
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -580,7 +580,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1zh-6ab1370b54aa884dc43781cd@f1calendar
-DTSTAMP:20261231T075751Z
+DTSTAMP:20270101T082242Z
 CREATED:20261226T114434Z
 LAST-MODIFIED:20261226T114434Z
 DTSTART:20271205T160000Z
@@ -591,7 +591,7 @@ DESCRIPTION:分站：第23站 · 卡塔尔大奖赛\n周末类型：冲刺
  赛程：正赛\n时间：2027年12月6日 00:00–02:00（北京时间）
  \n当地：2027年12月5日 19:00–21:00（卢赛尔当地时间）\n\n
  数据来源：F1 官方赛历\nhttps://calendar.formula1.com/\nhttps://ww
- w.formula1.com/en/racing/2027/qatar\n更新时间：2026-12-31 15:57
+ w.formula1.com/en/racing/2027/qatar\n更新时间：2027-01-01 16:22
 LOCATION:卢赛尔国际赛道
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -605,7 +605,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1zh-6ab1370b54aa884dc43781d2@f1calendar
-DTSTAMP:20261231T075751Z
+DTSTAMP:20270101T082242Z
 CREATED:20261226T114434Z
 LAST-MODIFIED:20261226T114434Z
 DTSTART:20271212T130000Z
@@ -616,8 +616,8 @@ DESCRIPTION:分站：第24站 · 阿布扎比大奖赛\n周末类型：冲
  \n赛程：正赛\n时间：2027年12月12日 21:00–23:00（北京时间
  ）\n当地：2027年12月12日 17:00–19:00（阿布扎比当地时间
  ）\n\n数据来源：F1 官方赛历\nhttps://calendar.formula1.com/\nhtt
- ps://www.formula1.com/en/racing/2027/abu-dhabi\n更新时间：2026-12-31 
- 15:57
+ ps://www.formula1.com/en/racing/2027/abu-dhabi\n更新时间：2027-01-01 
+ 16:22
 LOCATION:亚斯码头赛道
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
