@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <img alt="F1" src="https://img.shields.io/badge/F1-E10600?style=plastic&logo=f1&logoColor=white">
   <a href="https://conflux-336.github.io/F1Calendar/"><img alt="GitHub Pages" src="https://img.shields.io/github/deployments/Conflux-336/F1Calendar/github-pages?style=plastic&label=GitHub%20Pages&logo=githubpages&logoColor=white"></a>
   <a href="https://conflux-336.github.io/F1Calendar/calendar.ics"><img alt="ICS" src="https://img.shields.io/badge/ICS-完整版订阅-111827?style=plastic"></a>
   <img alt="赛季" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FConflux-336%2FF1Calendar%2Fmain%2Fschedule.json&query=seasons%5B0%5D&label=%E8%B5%9B%E5%AD%A3&style=flat&color=1f2937">
@@ -19,7 +20,7 @@
 </p>
 
 <p align="center">
-  <img alt="数据来源" src="https://img.shields.io/badge/数据来源-F1%20官方赛历-e10600?style=flat">
+  <img alt="数据来源" src="https://img.shields.io/badge/数据来源-F1%20官方赛历-e10600?style=flat&labelColor=15151e&logo=f1&logoColor=white">
   <img alt="更新" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FConflux-336%2FF1Calendar%2Fmain%2Fschedule.json&query=updated&label=%E6%9B%B4%E6%96%B0&style=flat&color=374151">
   <img alt="场次" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FConflux-336%2FF1Calendar%2Fmain%2Fschedule.json&query=eventCount&label=%E5%9C%BA%E6%AC%A1&style=flat&color=374151">
   <img alt="时区" src="https://img.shields.io/badge/时间戳-UTC%20自动换算-374151?style=flat">
