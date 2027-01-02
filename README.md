@@ -3,18 +3,26 @@
 </p>
 
 <p align="center">
-  <a href="https://conflux-336.github.io/F1Calendar/"><img alt="GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-在线订阅-e10600?style=for-the-badge&logo=githubpages&logoColor=white"></a>
-  <a href="https://conflux-336.github.io/F1Calendar/calendar.ics"><img alt="ICS" src="https://img.shields.io/badge/ICS-完整版订阅-111827?style=for-the-badge"></a>
-  <img alt="赛季" src="https://img.shields.io/badge/赛季-2027-1f2937?style=for-the-badge">
-  <img alt="语言" src="https://img.shields.io/badge/语言-中文-b91c1c?style=for-the-badge">
-  <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/License-MIT-0f766e?style=for-the-badge"></a>
+  <a href="https://conflux-336.github.io/F1Calendar/"><img alt="GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-在线订阅-e10600?style=plastic&logo=githubpages&logoColor=white"></a>
+  <a href="https://conflux-336.github.io/F1Calendar/calendar.ics"><img alt="ICS" src="https://img.shields.io/badge/ICS-完整版订阅-111827?style=plastic"></a>
+  <img alt="赛季" src="https://img.shields.io/badge/赛季-2027-1f2937?style=plastic">
+  <img alt="语言" src="https://img.shields.io/badge/语言-中文-b91c1c?style=plastic">
+  <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/Conflux-336/F1Calendar?style=plastic"></a>
 </p>
 
 <p align="center">
-  <img alt="数据来源" src="https://img.shields.io/badge/数据来源-F1%20官方赛历-e10600?style=flat-square">
-  <img alt="更新" src="https://img.shields.io/badge/更新-2026--12--27-374151?style=flat-square">
-  <img alt="场次" src="https://img.shields.io/badge/场次-124-374151?style=flat-square">
-  <img alt="时区" src="https://img.shields.io/badge/时间戳-UTC%20自动换算-374151?style=flat-square">
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26.svg?style=flat&logo=html5&logoColor=white">
+  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6.svg?style=flat&logo=css3&logoColor=white">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-323330.svg?style=flat&logo=javascript&logoColor=F7DF1E">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=Python&logoColor=ffffff">
+  <a href="https://github.com/Conflux-336/F1Calendar/actions/workflows/update.yml"><img alt="update workflow" src="https://img.shields.io/github/actions/workflow/status/Conflux-336/F1Calendar/update.yml?style=flat"></a>
+</p>
+
+<p align="center">
+  <img alt="数据来源" src="https://img.shields.io/badge/数据来源-F1%20官方赛历-e10600?style=flat">
+  <img alt="更新" src="https://img.shields.io/badge/更新-2026--12--27-374151?style=flat">
+  <img alt="场次" src="https://img.shields.io/badge/场次-124-374151?style=flat">
+  <img alt="时区" src="https://img.shields.io/badge/时间戳-UTC%20自动换算-374151?style=flat">
 </p>
 
 # F1 中文赛历
